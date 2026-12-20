@@ -53,7 +53,9 @@ video, iframe {
   margin: 0 30px;
 }
 /* Garde la carte d'Étampes en grand format */
+/* Carte d'Étampes à sa taille d'origine pour garder les zones cliquables alignées */
 img.carte {
-  max-width: 100%;
-  width: auto;
+  max-width: none ;
+  width: auto ;
+  height: auto ;
 }
